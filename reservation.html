@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reservasi Gym</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reservation.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Reservasi Gym</h1>
+        <p class="subtitle">Silakan isi form untuk melakukan reservasi</p>
+
+        <form>
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Masukkan email" required>
+
+            <label>No. Telepon</label>
+            <input type="tel" placeholder="08xxxxxxxxxx" required>
+
+            <label>Tanggal Reservasi</label>
+            <input type="date" required>
+
+            <label>Jam Latihan</label>
+            <input type="time" required>
+
+            <label>Paket</label>
+            <select required>
+                <option value="">-- Pilih Paket --</option>
+                <option>Paket Harian</option>
+                <option>Paket Mingguan</option>
+                <option>Paket Bulanan</option>
+                <option>Personal Trainer</option>
+            </select>
+
+            <label>Catatan</label>
+            <textarea placeholder="Catatan tambahan (opsional)"></textarea>
+
+            <button type="submit">Kirim Reservasi</button>
+        </form>
+    </div>
+
+</body>
+
+</html>
